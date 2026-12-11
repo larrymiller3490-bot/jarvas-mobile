@@ -1,0 +1,8 @@
+openai>=1.55,<3
+PyAudio>=0.2.14
+SpeechRecognition>=3.10
+pyttsx3>=2.98
+python-dotenv>=1.0
+Flask>=3.0,<4
+waitress>=3.0,<4
+
